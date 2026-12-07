@@ -1,0 +1,2 @@
+$execute if entity @s[team=fork_red] if items entity @s $(slot) minecraft:gray_bed[custom_data~{fork:true}] run item replace entity @s $(slot) with minecraft:red_bed[item_name=[{color:"red",text:"Respawn Bed"}],can_place_on={},custom_data={fork:true}]
+$execute if entity @s[team=fork_blue] if items entity @s $(slot) minecraft:gray_bed[custom_data~{fork:true}] run item replace entity @s $(slot) with minecraft:blue_bed[item_name=[{color:"blue",text:"Respawn Bed"}],can_place_on={},custom_data={fork:true}]

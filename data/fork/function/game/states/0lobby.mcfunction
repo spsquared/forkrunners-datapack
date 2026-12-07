@@ -7,6 +7,10 @@ execute as @a[team=!fork_blue,gamemode=!creative,gamemode=!spectator] at @s if e
 execute store result score #total_players fork_data if entity @a[tag=fork_player]
 execute store result score #ready_players fork_data if entity @a[tag=fork_player,scores={fork_ready=2}]
 
+# heal up and saturate for fairness
+effect give @a[tag=fork_player] saturation 1 9 true
+effect give @a[tag=fork_player] regeneration 1 9 true
+
 # run timer for readiness message
 scoreboard players add #ready_message fork_data 1
 execute if score #ready_message fork_data matches 200 run function fork:game/states/0lobby/ready_message

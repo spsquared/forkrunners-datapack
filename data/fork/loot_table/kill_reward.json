@@ -20,9 +20,9 @@
           "weight": 2
         }
       ],
-      "functions": [
+      "modifier": [
         {
-          "function": "minecraft:set_components",
+          "type": "minecraft:set_components",
           "components": {
             "minecraft:custom_data": {
               "fork": true
@@ -46,9 +46,9 @@
                   {
                     "type": "minecraft:item",
                     "name": "minecraft:arrow",
-                    "functions": [
+                    "modifier": [
                       {
-                        "function": "minecraft:set_count",
+                        "type": "minecraft:set_count",
                         "count": 8
                       }
                     ]
@@ -71,9 +71,9 @@
           "type": "minecraft:item",
           "name": "minecraft:egg",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 8
             }
           ]
@@ -82,9 +82,9 @@
           "type": "minecraft:item",
           "name": "minecraft:snowball",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 8
             }
           ]
@@ -93,13 +93,13 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_potion",
+              "type": "minecraft:set_potion",
               "id": "minecraft:harming"
             },
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 8
             }
           ]
@@ -108,21 +108,21 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_potion",
+              "type": "minecraft:set_potion",
               "id": "minecraft:poison"
             },
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 8
             }
           ]
         }
       ],
-      "functions": [
+      "modifier": [
         {
-          "function": "minecraft:set_components",
+          "type": "minecraft:set_components",
           "components": {
             "minecraft:custom_data": {
               "fork": true

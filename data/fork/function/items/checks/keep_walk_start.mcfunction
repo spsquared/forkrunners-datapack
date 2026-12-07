@@ -1,0 +1,4 @@
+# run storage keep.fn on each slot in priority order: cursor, offhand, lowest container slot, crafting grid
+scoreboard players set #keep_found fork_data 0
+data modify storage fork:data keep_checks.queue set value ["player.cursor","weapon.offhand","container.0","container.1","container.2","container.3","container.4","container.5","container.6","container.7","container.8","container.9","container.10","container.11","container.12","container.13","container.14","container.15","container.16","container.17","container.18","container.19","container.20","container.21","container.22","container.23","container.24","container.25","container.26","container.27","container.28","container.29","container.30","container.31","container.32","container.33","container.34","container.35","player.crafting.0","player.crafting.1","player.crafting.2","player.crafting.3"]
+function fork:items/checks/keep_walk with storage fork:data keep_checks

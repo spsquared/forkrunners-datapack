@@ -1,0 +1,3 @@
+execute if entity @s[team=fork_red] if score @s fork_bed_cooldown matches 0.. run give @s minecraft:red_bed[item_name=[{color:"red",text:"Respawn Bed"}],can_place_on={},custom_data={fork:true}]
+execute if entity @s[team=fork_blue] if score @s fork_bed_cooldown matches 0.. run give @s minecraft:blue_bed[item_name=[{color:"blue",text:"Respawn Bed"}],can_place_on={},custom_data={fork:true}]
+execute if entity @s[tag=fork_player] if score @s fork_bed_cooldown matches ..-1 run give @s minecraft:gray_bed[lore=[{color:"gray",text:"Your bed is on cooldown",italic:false}],custom_data={fork:true}]

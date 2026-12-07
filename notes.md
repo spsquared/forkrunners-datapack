@@ -21,4 +21,5 @@
     - gives you a lot of speed and reduces your air drag
   - spell items
     - makes player bouncy!
+- capture the flag gamemode
 - random spread around an armor stand or random armor stand selection?

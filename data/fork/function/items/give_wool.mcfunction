@@ -1,2 +1,2 @@
-execute if entity @s[team=fork_red] run give @s minecraft:red_wool[can_place_on={},custom_data={fork:true}] 64
-execute if entity @s[team=fork_blue] run give @s minecraft:blue_wool[can_place_on={},custom_data={fork:true}] 64
+give @s[team=fork_red] minecraft:red_wool[can_place_on={},custom_data={fork:true}] 64
+give @s[team=fork_blue] minecraft:blue_wool[can_place_on={},custom_data={fork:true}] 64

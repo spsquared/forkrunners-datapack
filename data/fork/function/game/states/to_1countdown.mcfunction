@@ -12,4 +12,4 @@ execute as @a[tag=fork_player] run attribute @s max_health base set 2
 execute as @a[tag=fork_player] run attribute @s safe_fall_distance base set 5
 
 # start countdown
-scoreboard players set #countdown fork_data 0
+scoreboard players set #countdown fork_gamestate 0

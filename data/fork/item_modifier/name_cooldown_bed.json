@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:gray_bed"
+  },
+  "on_pass": {
+    "type": "minecraft:set_name",
+    "target": "item_name",
+    "entity": "this",
+    "name": {
+      "score": {
+        "name": "#cooldown_bed_name",
+        "objective": "fork_data"
+      }
+    }
+  }
+}

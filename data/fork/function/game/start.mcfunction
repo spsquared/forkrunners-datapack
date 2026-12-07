@@ -5,6 +5,7 @@ execute unless entity @e[type=armor_stand,tag=fork_red] run scoreboard players s
 execute unless entity @e[type=armor_stand,tag=fork_blue] run scoreboard players set #missing_stands fork_data 1
 execute if score #missing_stands fork_data matches 1 run tellraw @a {"color":"red","text":"Failed to start: missing team joining stands. Run function admin to get started"}
 execute if score #missing_stands fork_data matches 1 run return fail
+tellraw @a [{"color":"green","text":"Walk up to an armor stand to join a team! Once ready, click the "},{"color":"gold","text":"[READY]"},{"color":"green","text":" button to enter the game."}]
 
 # setup players
 clear @a[gamemode=!creative,gamemode=!spectator]
