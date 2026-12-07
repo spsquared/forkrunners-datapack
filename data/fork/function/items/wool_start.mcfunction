@@ -10,4 +10,10 @@ item modify entity @s weapon.offhand fork:refill_wool
 
 # workaround since container.* isn't allowed in item modify commands
 scoreboard players set #wool_slot fork_data 0
+scoreboard players set #wool_max_slot fork_data 35
+data modify storage fork:data wool_slot.t set value "container"
+function fork:items/wool_slot {i:0}
+scoreboard players set #wool_slot fork_data 0
+scoreboard players set #wool_max_slot fork_data 3
+data modify storage fork:data wool_slot.t set value "crafting"
 function fork:items/wool_slot {i:0}

@@ -4,11 +4,15 @@ team modify fork_red displayName ["[",{"atlas":"items","sprite":"item/redstone"}
 team modify fork_red color red
 team modify fork_red prefix ["[",{"atlas":"items","sprite":"item/redstone",color:"white"},"] "]
 team modify fork_red friendlyFire false
+team modify fork_red nametagVisibility hideForOtherTeams
+team modify fork_red seeFriendlyInvisibles true
 team add fork_blue
 team modify fork_red displayName ["[",{"atlas":"items","sprite":"item/lapis_lazuli"},"]Lapis"]
 team modify fork_blue color blue
 team modify fork_blue prefix ["[",{"atlas":"items","sprite":"item/lapis_lazuli",color:"white"},"] "]
 team modify fork_blue friendlyFire false
+team modify fork_blue nametagVisibility hideForOtherTeams
+team modify fork_blue seeFriendlyInvisibles true
 
 # reset
 function fork:game/end

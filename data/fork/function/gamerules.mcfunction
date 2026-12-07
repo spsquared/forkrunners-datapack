@@ -10,6 +10,11 @@ gamerule immediate_respawn true
 gamerule tnt_explodes false
 gamerule mob_griefing false
 gamerule fire_spread_radius_around_player 0
+gamerule spawn_mobs false
+gamerule spawn_monsters false
+gamerule spawn_patrols false
+gamerule spawn_phantoms false
+gamerule spawn_wandering_traders false
 # items stupid
 gamerule mob_drops false
 gamerule block_drops false
